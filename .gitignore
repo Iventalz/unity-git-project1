@@ -1,0 +1,15 @@
+/Library/
+/Temp/
+/Logs/
+/Obj/
+/Build/
+/Builds/
+/UserSettings/
+/MemoryCaptures/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+/Packages/*-lock.json
